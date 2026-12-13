@@ -30,8 +30,8 @@ async function verificarSesion() {
         if (sessionUser) {
             sessionUser.textContent = `Usuario: ${data.usuario}`;
         }
-
         return true;
+
     } catch (error) {
         window.location.href = 'login.html';
         return false;
@@ -39,7 +39,7 @@ async function verificarSesion() {
 }
 
 function redirigirSiNoAutorizado(response) {
-    if (response.status === 401) {
+    if (response.status === 401) { // Error 401 "No autorizado"
         window.location.href = 'login.html';
         return true;
     }
@@ -53,7 +53,7 @@ async function cerrarSesion() {
     } catch (error) {
         console.error('Error al cerrar sesión:', error);
     }
-
+    // se manda de regreso al inicio de sesion
     window.location.href = 'login.html';
 }
 
@@ -192,9 +192,10 @@ async function toggleReadStatus(id, currentStatus) {
 
 // --- UTILIDADES DEL MODAL Y EVENTOS ---
 
+// parametros false y null por defecto asumiendo que es un nuevo libro
 function openModal(isEdit = false, bookData = null) {
     bookModal.classList.add('active');
-
+   // si es un edicion
     if (isEdit && bookData) {
         modalTitle.textContent = 'Editar Libro';
         document.getElementById('book-id').value = bookData.id;

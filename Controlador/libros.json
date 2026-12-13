@@ -63,10 +63,10 @@
         "id": 7,
         "titulo": "La Historia Interminable",
         "autor": "Micheal Ende",
-        "genero": "Fantasia",
+        "genero": "Ficción, Suspenso, Recuentos de vida",
         "notas": "Un clasico infantil maravilloso",
-        "leido": true,
-        "eliminado": false,
+        "leido": false,
+        "eliminado": true,
         "usuario": "admin"
     },
     {
@@ -99,6 +99,36 @@
         "genero": "Filosofía, Historia",
         "notas": "qwq",
         "leido": false,
+        "eliminado": false
+    },
+    {
+        "id": 11,
+        "usuario": "pablo",
+        "titulo": "Tokio Blues",
+        "autor": "Haruki Murakami",
+        "genero": "Fantasia oscura",
+        "notas": "buen libro",
+        "leido": false,
+        "eliminado": false
+    },
+    {
+        "id": 12,
+        "usuario": "pablo",
+        "titulo": "One Piece",
+        "autor": "Eiichiro Oda",
+        "genero": "Shonen",
+        "notas": "",
+        "leido": true,
+        "eliminado": false
+    },
+    {
+        "id": 13,
+        "usuario": "admin",
+        "titulo": "El principito",
+        "autor": "Antoine de Saint-Exupéry",
+        "genero": "Fantasia",
+        "notas": "novela corta ilustrada con acuarelas del propio autor que sigue a un aviador varado en el desierto del Sahara y a un niño de otro planeta que reflexiona sobre la amistad, el amor y la mirada de los adultos",
+        "leido": true,
         "eliminado": false
     }
 ]

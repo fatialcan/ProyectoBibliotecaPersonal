@@ -17,7 +17,7 @@ $password = trim($datos['password']);
 $archivo = __DIR__ . '/usuarios.json';
 
 if (!file_exists($archivo)) {
-    http_response_code(500);
+    http_response_code(500); // 500 error interno del servidor
     echo json_encode(["error" => "Archivo de usuarios no encontrado."]);
     exit;
 }
